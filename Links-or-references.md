@@ -4,3 +4,4 @@
 
 [http://www.cs.sjsu.edu/~pearce/modules/lectures/ooa/](http://www.cs.sjsu.edu/~pearce/modules/lectures/ooa/)
 
+http://www.cs.sjsu.edu/~pearce/modules/lectures/ooa/requirements/relations.htm
