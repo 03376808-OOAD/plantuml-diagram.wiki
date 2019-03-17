@@ -8,3 +8,5 @@ http://www.cs.sjsu.edu/~pearce/modules/lectures/ooa/requirements/relations.htm
 
 
 http://siam2dev.net/E_Learning/OOAD/
+
+http://www.dpu.ac.th/dpuir/upload/file/it_project/is/{:01..20}.pdf
